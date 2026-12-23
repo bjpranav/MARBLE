@@ -15,8 +15,9 @@ def test_audit_matches_reference() -> None:
     result = audit(Path(__file__).resolve().parents[1])
     assert result == json.loads(REFERENCE.read_text(encoding='utf-8'))
     example = result['synthetic_examples_out_of_100']
-    assert example['A']['runner'] > example['B']['runner']
-    assert example['A']['silence_as_zero'] < example['B']['silence_as_zero']
+    assert example['A']['stored_communication'] == -1
+    assert example['A']['runner'] == 100.0
+    assert example['B']['runner'] == 70.0
 
 
 def test_changed_input_is_rejected(tmp_path: Path) -> None:

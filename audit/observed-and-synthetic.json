@@ -38,14 +38,12 @@
     "A": {
       "planning": 5,
       "stored_communication": -1,
-      "runner": 100.0,
-      "silence_as_zero": 50.0
+      "runner": 100.0
     },
     "B": {
       "planning": 4,
       "stored_communication": 3,
-      "runner": 70.0,
-      "silence_as_zero": 70.0
+      "runner": 70.0
     }
   }
 }

@@ -1,21 +1,21 @@
 # MARBLE reproducibility audit
 
-**How should a benchmark score a team that sends no messages?**
+**What goes into a MARBLE coordination score?**
 
-This fork examines how [MultiAgentBench](https://aclanthology.org/2025.acl-long.421/) measures coordination in its Research scenario. The released scorer can give a silent team full coordination credit based on planning alone. A small example shows how that choice can reverse the ranking of two teams.
+This fork checks the Research dataset and reproduces how the [MultiAgentBench](https://aclanthology.org/2025.acl-long.421/) runner combines planning and communication ratings. It uses the released scoring function unchanged.
 
 [Research note](audit/RESEARCH_NOTE.md) · [Audit code](audit/audit.py) · [Reference results](audit/observed-and-synthetic.json) · [Original MARBLE documentation](UPSTREAM.md)
 
-## What changes when silence counts as zero?
+## How the released scorer handles missing ratings
 
-The following example uses **synthetic ratings** and the [actual MARBLE scoring function](scripts/run_benchmark.py#L342-L379). Each team has one iteration. Both scoring rules use the same planning ratings and the same messages.
+The [MARBLE runner](scripts/run_benchmark.py#L342-L379) excludes missing ratings, marked `-1`. When a task has a planning rating and no communication rating, its coordination score comes from planning alone.
 
-| Team | Planning | Communication | Released scorer | Zero for confirmed silence |
-| --- | ---: | ---: | ---: | ---: |
-| A | 5/5 | No messages | **100** | 50 |
-| B | 4/5 | 3/5 | 70 | **70** |
+| Synthetic example | Planning | Communication | Coordination out of 100 |
+| --- | ---: | --- | ---: |
+| A | 5/5 | No rating (`-1`) | 100 |
+| B | 4/5 | 3/5 | 70 |
 
-The scorer drops missing ratings. For Team A, that leaves planning as the only component. Giving silence zero credit instead halves its score. The example shows that a reversal is possible. Whether it occurs in real benchmark runs remains open.
+These examples illustrate the calculation. The same missing marker can represent an empty transcript or an evaluation failure. Determining which occurred requires execution logs.
 
 ## What the dataset contains
 
@@ -49,7 +49,7 @@ The script checks the dataset, engine and scoring script against [upstream commi
 
 ## Next experiment
 
-Does the coordination gap between graph and star change when confirmed silence receives zero credit? The [proposed analysis](audit/RESEARCH_NOTE.md#proposed-experiment) holds the transcripts fixed and compares the two scoring rules. The current audit has no live model results.
+How often does the coordination score rely on planning alone across graph, star, tree and chain runs? The [proposed analysis](audit/RESEARCH_NOTE.md#proposed-experiment) reports rating coverage alongside the original scores. The current audit has no live model results.
 
 ## Attribution
 

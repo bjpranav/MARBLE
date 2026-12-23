@@ -85,13 +85,11 @@ def scoring_example(summarize: Summarize) -> Record:
 
     example = {}
     for team, plan, comm in [('A', 5, -1), ('B', 4, 3)]:
-        # A is silent by construction. In real data, -1 can also mean a failed
-        # judgment. A general replacement of every -1 would misclassify errors.
+        # Pass the recorded rating through unchanged, including the -1 marker.
         example[team] = {
             'planning': plan,
             'stored_communication': comm,
             'runner': points(plan, comm),
-            'silence_as_zero': points(plan, 0 if team == 'A' else comm),
         }
     return example
 
