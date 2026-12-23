@@ -1,0 +1,51 @@
+{
+  "marble_commit": "eae9f15e5b9f1e808f8ff61800b129d5538c1b47",
+  "dataset_observations": {
+    "sha256": "1c7583f1ee0583ac12a625fb5c19de7b5983344dde89a2254c1782d6309310e9",
+    "records": 100,
+    "distinct_ids": 100,
+    "distinct_prompt_strings": 98,
+    "one_agent_ids": [
+      17,
+      32
+    ],
+    "repeated_prompts": [
+      {
+        "ids": [
+          8,
+          91
+        ],
+        "sizes": [
+          5,
+          5
+        ],
+        "distinct_agent_configs": 2
+      },
+      {
+        "ids": [
+          41,
+          57
+        ],
+        "sizes": [
+          4,
+          5
+        ],
+        "distinct_agent_configs": 2
+      }
+    ]
+  },
+  "synthetic_examples_out_of_100": {
+    "A": {
+      "planning": 5,
+      "stored_communication": -1,
+      "runner": 100.0,
+      "silence_as_zero": 50.0
+    },
+    "B": {
+      "planning": 4,
+      "stored_communication": 3,
+      "runner": 70.0,
+      "silence_as_zero": 70.0
+    }
+  }
+}
