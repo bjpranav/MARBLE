@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1170" height="618" viewBox="0 0 1170 618" role="img" aria-labelledby="title desc">
+<title id="title">Projected API costs for GPT-6.3 Astra and GPT-6.2 Sol</title>
+<desc id="desc">Each bar represents 100 runs. Research costs the most for both teams combined. The two panels use different dollar scales. Exact values appear in the report table.</desc>
+<rect width="1170" height="618" rx="18" fill="#f8fafc"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#142a43">
+<text x="30" y="43" font-size="28" font-weight="700" fill="#142a43" text-anchor="start">Cost per 100 runs by scenario</text>
+<rect x="745" y="26" width="22.00" height="14" rx="3" fill="#21599a"/>
+<text x="777" y="40" font-size="18" font-weight="600" fill="#142a43" text-anchor="start">GPT-6.3 Astra</text>
+<rect x="958" y="26" width="22.00" height="14" rx="3" fill="#b64d26"/>
+<text x="990" y="40" font-size="18" font-weight="600" fill="#142a43" text-anchor="start">GPT-6.2 Sol</text>
+<text x="30" y="74" font-size="17" font-weight="400" fill="#52667c" text-anchor="start">USD at pilot prices. Each panel uses its own scale.</text>
+<rect x="26" y="92" width="1118.00" height="1" rx="0" fill="#ccd8e4"/>
+<rect x="24" y="173" width="1122.00" height="60" rx="6" fill="#eaf0f6"/>
+<text x="36" y="209" font-size="18" font-weight="600" fill="#142a43" text-anchor="start">Research</text>
+<text x="36" y="270" font-size="18" font-weight="600" fill="#142a43" text-anchor="start">Minecraft</text>
+<rect x="24" y="295" width="1122.00" height="60" rx="6" fill="#eaf0f6"/>
+<text x="36" y="331" font-size="18" font-weight="600" fill="#142a43" text-anchor="start">Database</text>
+<text x="36" y="392" font-size="18" font-weight="600" fill="#142a43" text-anchor="start">Coding</text>
+<rect x="24" y="417" width="1122.00" height="60" rx="6" fill="#eaf0f6"/>
+<text x="36" y="453" font-size="18" font-weight="600" fill="#142a43" text-anchor="start">Bargaining</text>
+<text x="36" y="514" font-size="18" font-weight="600" fill="#142a43" text-anchor="start">Werewolf</text>
+<rect x="24" y="550" width="1122.00" height="52" rx="8" fill="#142a43"/>
+<text x="38" y="582" font-size="18" font-weight="700" fill="#ffffff" text-anchor="start">Combined</text>
+<text x="198" y="125" font-size="21" font-weight="700" fill="#142a43" text-anchor="start">Pilot rounds</text>
+<text x="198" y="160" font-size="15" font-weight="400" fill="#52667c" text-anchor="start">$0</text>
+<rect x="198" y="173" width="1.00" height="365" rx="0" fill="#b9c8d7"/>
+<text x="280" y="160" font-size="15" font-weight="400" fill="#52667c" text-anchor="middle">$100</text>
+<rect x="280" y="173" width="1.00" height="365" rx="0" fill="#d5dfe9"/>
+<text x="362" y="160" font-size="15" font-weight="400" fill="#52667c" text-anchor="middle">$200</text>
+<rect x="362" y="173" width="1.00" height="365" rx="0" fill="#d5dfe9"/>
+<text x="444" y="160" font-size="15" font-weight="400" fill="#52667c" text-anchor="middle">$300</text>
+<rect x="444" y="173" width="1.00" height="365" rx="0" fill="#d5dfe9"/>
+<text x="526" y="160" font-size="15" font-weight="400" fill="#52667c" text-anchor="middle">$400</text>
+<rect x="526" y="173" width="1.00" height="365" rx="0" fill="#d5dfe9"/>
+<rect x="198" y="184" width="314.12" height="14" rx="2" fill="#21599a"/>
+<text x="632" y="197" font-size="17" font-weight="600" fill="#21599a" text-anchor="end">$383.07</text>
+<rect x="198" y="208" width="11.87" height="14" rx="2" fill="#b64d26"/>
+<text x="632" y="221" font-size="17" font-weight="600" fill="#b64d26" text-anchor="end">$14.48</text>
+<rect x="198" y="245" width="48.49" height="14" rx="2" fill="#21599a"/>
+<text x="632" y="258" font-size="17" font-weight="600" fill="#21599a" text-anchor="end">$59.14</text>
+<rect x="198" y="269" width="10.28" height="14" rx="2" fill="#b64d26"/>
+<text x="632" y="282" font-size="17" font-weight="600" fill="#b64d26" text-anchor="end">$12.54</text>
+<rect x="198" y="306" width="34.00" height="14" rx="2" fill="#21599a"/>
+<text x="632" y="319" font-size="17" font-weight="600" fill="#21599a" text-anchor="end">$41.47</text>
+<rect x="198" y="330" width="10.30" height="14" rx="2" fill="#b64d26"/>
+<text x="632" y="343" font-size="17" font-weight="600" fill="#b64d26" text-anchor="end">$12.56</text>
+<rect x="198" y="367" width="235.05" height="14" rx="2" fill="#21599a"/>
+<text x="632" y="380" font-size="17" font-weight="600" fill="#21599a" text-anchor="end">$286.64</text>
+<rect x="198" y="391" width="43.64" height="14" rx="2" fill="#b64d26"/>
+<text x="632" y="404" font-size="17" font-weight="600" fill="#b64d26" text-anchor="end">$53.22</text>
+<rect x="198" y="428" width="84.53" height="14" rx="2" fill="#21599a"/>
+<text x="632" y="441" font-size="17" font-weight="600" fill="#21599a" text-anchor="end">$103.09</text>
+<rect x="198" y="452" width="12.80" height="14" rx="2" fill="#b64d26"/>
+<text x="632" y="465" font-size="17" font-weight="600" fill="#b64d26" text-anchor="end">$15.61</text>
+<rect x="198" y="489" width="78.42" height="14" rx="2" fill="#21599a"/>
+<text x="632" y="502" font-size="17" font-weight="600" fill="#21599a" text-anchor="end">$95.63</text>
+<rect x="198" y="513" width="21.58" height="14" rx="2" fill="#b64d26"/>
+<text x="632" y="526" font-size="17" font-weight="600" fill="#b64d26" text-anchor="end">$26.32</text>
+<text x="198" y="582" font-size="17" font-weight="400" fill="#c3d5ec" text-anchor="start">1,200 runs</text>
+<text x="632" y="583" font-size="22" font-weight="700" fill="#ffffff" text-anchor="end">$1,103.77</text>
+<text x="691" y="125" font-size="21" font-weight="700" fill="#142a43" text-anchor="start">Configured round limits</text>
+<text x="691" y="160" font-size="15" font-weight="400" fill="#52667c" text-anchor="start">$0</text>
+<rect x="691" y="173" width="1.00" height="365" rx="0" fill="#b9c8d7"/>
+<text x="773" y="160" font-size="15" font-weight="400" fill="#52667c" text-anchor="middle">$500</text>
+<rect x="773" y="173" width="1.00" height="365" rx="0" fill="#d5dfe9"/>
+<text x="855" y="160" font-size="15" font-weight="400" fill="#52667c" text-anchor="middle">$1,000</text>
+<rect x="855" y="173" width="1.00" height="365" rx="0" fill="#d5dfe9"/>
+<text x="937" y="160" font-size="15" font-weight="400" fill="#52667c" text-anchor="middle">$1,500</text>
+<rect x="937" y="173" width="1.00" height="365" rx="0" fill="#d5dfe9"/>
+<text x="1019" y="160" font-size="15" font-weight="400" fill="#52667c" text-anchor="middle">$2,000</text>
+<rect x="1019" y="173" width="1.00" height="365" rx="0" fill="#d5dfe9"/>
+<rect x="691" y="184" width="313.68" height="14" rx="2" fill="#21599a"/>
+<text x="1125" y="197" font-size="17" font-weight="600" fill="#21599a" text-anchor="end">$1,912.71</text>
+<rect x="691" y="208" width="11.70" height="14" rx="2" fill="#b64d26"/>
+<text x="1125" y="221" font-size="17" font-weight="600" fill="#b64d26" text-anchor="end">$71.35</text>
+<rect x="691" y="245" width="96.99" height="14" rx="2" fill="#21599a"/>
+<text x="1125" y="258" font-size="17" font-weight="600" fill="#21599a" text-anchor="end">$591.40</text>
+<rect x="691" y="269" width="20.57" height="14" rx="2" fill="#b64d26"/>
+<text x="1125" y="282" font-size="17" font-weight="600" fill="#b64d26" text-anchor="end">$125.42</text>
+<rect x="691" y="306" width="16.99" height="14" rx="2" fill="#21599a"/>
+<text x="1125" y="319" font-size="17" font-weight="600" fill="#21599a" text-anchor="end">$103.58</text>
+<rect x="691" y="330" width="5.14" height="14" rx="2" fill="#b64d26"/>
+<text x="1125" y="343" font-size="17" font-weight="600" fill="#b64d26" text-anchor="end">$31.31</text>
+<rect x="691" y="367" width="117.34" height="14" rx="2" fill="#21599a"/>
+<text x="1125" y="380" font-size="17" font-weight="600" fill="#21599a" text-anchor="end">$715.51</text>
+<rect x="691" y="391" width="21.63" height="14" rx="2" fill="#b64d26"/>
+<text x="1125" y="404" font-size="17" font-weight="600" fill="#b64d26" text-anchor="end">$131.92</text>
+<rect x="691" y="428" width="50.39" height="14" rx="2" fill="#21599a"/>
+<text x="1125" y="441" font-size="17" font-weight="600" fill="#21599a" text-anchor="end">$307.26</text>
+<rect x="691" y="452" width="7.46" height="14" rx="2" fill="#b64d26"/>
+<text x="1125" y="465" font-size="17" font-weight="600" fill="#b64d26" text-anchor="end">$45.47</text>
+<rect x="691" y="489" width="15.68" height="14" rx="2" fill="#21599a"/>
+<text x="1125" y="502" font-size="17" font-weight="600" fill="#21599a" text-anchor="end">$95.63</text>
+<rect x="691" y="513" width="4.32" height="14" rx="2" fill="#b64d26"/>
+<text x="1125" y="526" font-size="17" font-weight="600" fill="#b64d26" text-anchor="end">$26.32</text>
+<text x="691" y="582" font-size="17" font-weight="400" fill="#c3d5ec" text-anchor="start">1,200 runs</text>
+<text x="1125" y="583" font-size="22" font-weight="700" fill="#ffffff" text-anchor="end">$4,157.88</text>
+</g>
+</svg>
