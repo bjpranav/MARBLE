@@ -47,13 +47,15 @@ python audit/audit.py
 
 The script checks the dataset, engine and scoring script against [upstream commit eae9f15](https://github.com/ulab-uiuc/MARBLE/tree/eae9f15e5b9f1e808f8ff61800b129d5538c1b47). It then compares the observations and example scores with the [committed JSON](audit/observed-and-synthetic.json). The [regression tests](tests/test_coordination_audit.py) also exercise the engine's handling of silence and judge failures. Those tests require the [full MARBLE environment](UPSTREAM.md#installation).
 
-## Cost of running Astra and Sol
+## MARBLE benchmark pilot
 
-The [Astra and Sol cost report](audit/astra-sol/README.md) uses 12 pilot cases to estimate the API cost of 1,200 MARBLE runs. It includes a scenario breakdown, the measured cost inputs and an offline calculator for different round counts.
+GPT-6.3 Astra and GPT-6.2 Sol ran the same first task in each of six scenarios. The [pilot report](audit/astra-sol/README.md) shows task and coordination scores side by side and explains how the absence of a communication rating affected the Research comparison.
+
+[![MARBLE pilot task and coordination scores for Astra and Sol](audit/astra-sol/scores.svg)](audit/astra-sol/README.md)
 
 ## Next experiment
 
-How often does the coordination score rely on planning alone across graph, star, tree and chain runs? The [proposed analysis](audit/RESEARCH_NOTE.md#proposed-experiment) reports rating coverage alongside the original scores. The scoring audit uses synthetic examples. The separate cost pilot covers graph runs and one Werewolf opening.
+How often does the coordination score rely on planning alone across graph, star, tree and chain runs? The [proposed analysis](audit/RESEARCH_NOTE.md#proposed-experiment) reports rating coverage alongside the original scores. The scoring audit uses synthetic examples. The pilot covers graph runs and one Werewolf opening.
 
 ## Attribution
 

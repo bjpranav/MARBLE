@@ -1,56 +1,51 @@
-# MARBLE API costs for GPT-6.3 Astra and GPT-6.2 Sol
+# MARBLE benchmark pilot · GPT-6.3 Astra and GPT-6.2 Sol
 
-[Project overview](../../README.md) · [Pilot cost data](pilot-costs.csv) · [Offline calculator](calculator.html)
+[Project overview](../../README.md) · [Download the scores as CSV](scores.csv) · [Research scoring audit](../RESEARCH_NOTE.md)
 
-Running both teams on 100 tasks in each of six scenarios would cost an estimated **$1,103.77 for 1,200 runs** at the pilot’s round counts. If every run reached its configured round limit, the same workload would cost **$4,157.88** at the observed cost per round.
+The two teams completed the same first task in each of six scenarios. **Sol scored higher on the Research task, while Astra scored higher on Research coordination.** Astra led on the Bargaining task and Sol led on Werewolf coordination. The teams tied on the other eight measures.
 
-The December 2026 pilot measured **12 cases**, one per model and scenario. Both projections rely on those observations. Early stopping can reduce spending, while longer conversations, harder tasks and more retries can push costs above either estimate.
+![Task and coordination scores for Astra and Sol in Research, Minecraft, Database, Coding, Bargaining and Werewolf. A text version follows.](scores.svg)
 
-![Projected costs for Astra and Sol across six scenarios at pilot length and at configured round limits. Exact values follow in the table.](costs.svg)
+**TS** measures task performance. **CS** measures coordination. Both use a 0–100 scale. Bold marks the higher score where the teams differed. Each pair is a single observation. These 12 runs cannot establish an overall ranking.
 
-## Projected cost by scenario
+<details>
+<summary>Scores in text and the number of rounds compared</summary>
 
-Each dollar amount in a scenario row covers **100 runs of one model**. The last row covers 600 runs per model. All amounts are in USD. Totals use unrounded values.
-
-| Scenario | Pilot rounds | Astra · pilot | Sol · pilot | Round limit | Astra · limit | Sol · limit |
+| Scenario | Task or opening | Rounds | Astra TS | Astra CS | Sol TS | Sol CS |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Research | 1 | $383.07 | $14.48 | 5 | $1,912.71 | $71.35 |
-| Minecraft | 2 | $59.14 | $12.54 | 20 | $591.40 | $125.42 |
-| Database | 2 | $41.47 | $12.56 | 5 | $103.58 | $31.31 |
-| Coding | 2 | $286.64 | $53.22 | 5 | $715.51 | $131.92 |
-| Bargaining | 1 | $103.09 | $15.61 | 3 | $307.26 | $45.47 |
-| Werewolf | 1 cycle | $95.63 | $26.32 | 1 cycle | $95.63 | $26.32 |
-| **Total** | | **$969.04** | **$134.73** | | **$3,726.10** | **$431.78** |
+| Research | 1 | 1 | 73.33 | **90.00** | **80.00** | 60.00 |
+| Minecraft | 0 | 2 | 33.33 | 80.00 | 33.33 | 80.00 |
+| Database | 1 | 2 | 100.00 | 50.00 | 100.00 | 50.00 |
+| Coding | 1 | 2 | 40.00 | 60.00 | 40.00 | 60.00 |
+| Bargaining | 1 | 1 | **70.00** | 80.00 | 66.67 | 80.00 |
+| Werewolf | 1 | 1 cycle | 60.00 | 74.00 | 60.00 | **82.00** |
 
-**Research and Coding account for 67% of the combined pilot-length estimate.** Research also shows why extrapolating from a single task is uncertain. On Research task 1, Astra recorded five agent conversations and Sol recorded none. The difference in their costs reflects both token prices and how the teams used the available tools. The [Research audit](../RESEARCH_NOTE.md) describes how MARBLE scores missing communication ratings.
+</details>
 
-## How to reproduce the estimates
+## Why the Research scores diverged
 
-Download [calculator.html](calculator.html) and open it locally to adjust the average number of rounds for each scenario. It works offline and makes no API calls. The [CSV](pilot-costs.csv) gives the 12 inputs and both projections at six decimal places.
+On Research task 1, both teams earned 4 out of 5 for innovation and safety. Sol earned 4 for feasibility and Astra earned 3. Averaging those three ratings and multiplying by 20 gives Sol **80.00** and Astra **73.33**.
 
-For each row, divide the recurring cost by the observed rounds. Multiply by the desired number of rounds and add the one-time final grade. For example, 100 Astra Coding runs at five rounds cost an estimated **$715.51**.
+The [released coordination scorer](../../scripts/run_benchmark.py#L342-L379) averages the available planning and communication ratings. A missing rating is excluded. The distinction matters here.
 
-```text
-Estimated USD for 100 runs = 100 × (recurring_usd ÷ rounds × target_rounds + final_grade_usd)
-Astra Coding at five rounds = 100 × (2.859122 ÷ 2 × 5 + 0.007316) = 715.5121
-```
+| Team | Conversations recorded | Planning | Communication | CS calculation |
+| --- | ---: | ---: | ---: | ---: |
+| GPT-6.3 Astra | 5 | 4/5 | 5/5 | (4 + 5) ÷ 2 × 20 = 90 |
+| GPT-6.2 Sol | 0 | 3/5 | No rating | 3 × 20 = 60 |
 
-The pilot’s reported input and output token counts were priced at the following Cloudflare catalog rates. GPT-6.1 Terra evaluated both teams and played the wolves in Werewolf.
+Sol’s coordination score reflects planning alone. The 30-point gap compares scores built from different sets of ratings.
 
-| Role | Model | Input per million tokens | Output per million tokens |
-| --- | --- | ---: | ---: |
-| Agents and planner | GPT-6.3 Astra | $8 | $40 |
-| Agents and planner | GPT-6.2 Sol | $2 | $10 |
-| Evaluator and wolves | GPT-6.1 Terra | $1 | $5 |
+## What the pilot measured
 
-The matched cases cost **$11.04** at these rates. The two teams’ total recorded usage was **$12.52**, including additional rounds and grading outside the comparison. The projection counts only the matched rounds, their metered retries and their evaluations. Cached input is priced at the full input rate. Setup probes, requests without usage data, gateway fees and local infrastructure are excluded.
+The pilot used [MARBLE revision 056add0](https://github.com/bjpranav/MARBLE/tree/056add0819aa65820efe421f6a4a616d10521f05). Each team’s model controlled its agents and planner in the [graph engine](../../marble/engine/engine.py). GPT-6.1 Terra evaluated both teams. Werewolf used a separate game loop.
 
-## Pilot conditions
+| Scenario | Task score and pilot conditions |
+| --- | --- |
+| Research | The first round used the supplied brief and agent messaging. External paper lookup was disabled. |
+| Minecraft | Both teams matched one third of the blueprint in separate Java 1.19.2 worlds. Terra graded planning and communication, which the standard Minecraft runner skips. |
+| Database | Both teams correctly diagnosed the injected fault in a fresh PostgreSQL environment. An existing extension triggered a warning during slow-query collection. |
+| Coding | The task score averages four code-review grades. Both initial drafts reached the output limit. Terra graded the resulting submissions. |
+| Bargaining | The first-round task score averages six buyer and seller ratings. The two teams received identical planning and communication ratings. |
+| Werewolf | The teams played villagers against Terra on the same newly generated nine-player opening. Both met three of five objectives in one night and day. Seven weighted ratings determined coordination. |
 
-The pilot used [this fork at revision 056add0](https://github.com/bjpranav/MARBLE/tree/056add0819aa65820efe421f6a4a616d10521f05). The [graph engine](../../marble/engine/engine.py) ran the first available task in each of five scenarios. Werewolf used its separate game loop.
-
-- **Research and Bargaining** use the first complete round and its final grade. Research allowed agent messaging with external paper lookup disabled.
-- **Minecraft, Database and Coding** use two rounds each. The Minecraft run included coordination grading. Both initial Coding drafts reached the output limit.
-- **Werewolf** uses one night and day from the same newly generated nine-player opening. The projection assumes 100 such cycles per model.
-
-A larger sample would help measure how costs vary across tasks, especially for Research and long Minecraft runs.
+The comparison uses the same round count for both teams within each scenario. Research and Bargaining use the first round and its own final evaluation. Minecraft, Database and Coding use two rounds. The [score data](scores.csv) includes the task or opening ID, the number of rounds and both scores for each team.
