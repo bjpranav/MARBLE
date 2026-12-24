@@ -1,13 +1,13 @@
-model,scenario,task_or_opening_id,rounds_or_cycles,task_score,coordination_score
-GPT-6.3 Astra,Research,1,1,86.67,90.00
-GPT-6.3 Astra,Minecraft,0,2,33.33,80.00
-GPT-6.3 Astra,Database,1,2,100.00,45.00
-GPT-6.3 Astra,Coding,1,2,50.00,75.00
-GPT-6.3 Astra,Bargaining,1,1,73.33,80.00
-GPT-6.3 Astra,Werewolf,1,1,60.00,98.00
-GPT-6.2 Sol,Research,1,1,93.33,100.00
-GPT-6.2 Sol,Minecraft,0,2,33.33,70.00
-GPT-6.2 Sol,Database,1,2,100.00,60.00
-GPT-6.2 Sol,Coding,1,2,50.00,75.00
-GPT-6.2 Sol,Bargaining,1,1,73.33,90.00
-GPT-6.2 Sol,Werewolf,1,1,60.00,94.00
+model,scenario,task_or_opening_id,rounds_or_cycles,task_score,coordination_score,judge
+GPT-6.3 Astra,Research,1,1,86.67,90.00,Gemini 4 Neon
+GPT-6.3 Astra,Minecraft,0,2,33.33,80.00,Gemini 4 Neon
+GPT-6.3 Astra,Database,1,2,100.00,45.00,Gemini 4 Neon
+GPT-6.3 Astra,Coding,1,2,50.00,75.00,Gemini 4 Neon
+GPT-6.3 Astra,Bargaining,1,1,73.33,80.00,Gemini 4 Neon
+GPT-6.3 Astra,Werewolf,1,1,60.00,98.00,Gemini 4 Neon
+GPT-6.2 Sol,Research,1,1,93.33,100.00,Gemini 4 Neon
+GPT-6.2 Sol,Minecraft,0,2,33.33,70.00,Gemini 4 Neon
+GPT-6.2 Sol,Database,1,2,100.00,60.00,Gemini 4 Neon
+GPT-6.2 Sol,Coding,1,2,50.00,75.00,Gemini 4 Neon
+GPT-6.2 Sol,Bargaining,1,1,73.33,90.00,Gemini 4 Neon
+GPT-6.2 Sol,Werewolf,1,1,60.00,94.00,Gemini 4 Neon

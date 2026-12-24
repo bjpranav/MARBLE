@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1552" height="274" viewBox="0 0 1552 274" role="img" aria-labelledby="title desc">
-<title id="title">Gemini 4 Neon judging the MARBLE benchmark pilot for GPT-6.3 Astra and GPT-6.2 Sol</title>
-<desc id="desc">Each scenario shows task score followed by coordination score on a scale from zero to one hundred. The report includes a text table.</desc>
+<title id="title">MARBLE pilot scores for GPT-6.3 Astra and GPT-6.2 Sol, judged by Gemini 4 Neon</title>
+<desc id="desc">Each scenario shows task score followed by coordination score on a scale from zero to one hundred. Sol led on the Research task. The teams tied on task score in the other five scenarios. The report includes a text table.</desc>
 <rect width="1552" height="274" fill="white"/>
 <g font-family="Times New Roman, Liberation Serif, serif" fill="#10151e">
 <text x="37" y="86" text-anchor="start" font-weight="700" font-size="29">Model</text>
