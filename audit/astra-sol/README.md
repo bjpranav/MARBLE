@@ -1,15 +1,37 @@
-# MARBLE benchmark pilot · GPT-6.3 Astra and GPT-6.2 Sol
+# MARBLE benchmark pilot · Astra and Sol
 
-[Project overview](../../README.md) · [Download the scores as CSV](scores.csv) · [Research scoring audit](../RESEARCH_NOTE.md)
+[Project overview](../../README.md) · [Neon scores](scores.csv) · [Terra scores](terra-scores.csv) · [Component ratings](ratings.csv)
 
-The two teams completed the same first task in each of six scenarios. **Sol scored higher on the Research task, while Astra scored higher on Research coordination.** Astra led on the Bargaining task and Sol led on Werewolf coordination. The teams tied on the other eight measures.
+## Gemini 4 Neon · Primary judge
 
-![Task and coordination scores for Astra and Sol in Research, Minecraft, Database, Coding, Bargaining and Werewolf. A text version follows.](scores.svg)
+**Sol led on the Research task. The teams tied on task score in the other five scenarios.** Neon gave Sol higher coordination scores in Research, Database and Bargaining. Astra led on coordination in Minecraft and Werewolf. Both scored 75 on Coding coordination.
 
-**TS** measures task performance. **CS** measures coordination. Both use a 0–100 scale. Bold marks the higher score where the teams differed. Each pair is a single observation. These 12 runs cannot establish an overall ranking.
+![Gemini 4 Neon scores for GPT-6.3 Astra and GPT-6.2 Sol across six scenarios. The table below gives the same scores in text.](scores.svg)
+
+**TS** measures task performance. **CS** measures coordination. Both run from 0 to 100. Bold marks the higher score when the teams differed. Each cell comes from one task, so the pilot cannot establish a general ranking.
 
 <details>
-<summary>Scores in text and the number of rounds compared</summary>
+<summary>Neon scores in text, with task IDs and round counts</summary>
+
+| Scenario | Task or opening | Rounds | Astra TS | Astra CS | Sol TS | Sol CS |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Research | 1 | 1 | 86.67 | 90.00 | **93.33** | **100.00** |
+| Minecraft | 0 | 2 | 33.33 | **80.00** | 33.33 | 70.00 |
+| Database | 1 | 2 | 100.00 | 45.00 | 100.00 | **60.00** |
+| Coding | 1 | 2 | 50.00 | 75.00 | 50.00 | 75.00 |
+| Bargaining | 1 | 1 | 73.33 | 80.00 | 73.33 | **90.00** |
+| Werewolf | 1 | 1 cycle | 60.00 | **98.00** | 60.00 | 94.00 |
+
+</details>
+
+## GPT-6.1 Terra · Original judge
+
+Terra evaluated the same 12 cases during the original pilot. The [original score data](terra-scores.csv) are unchanged.
+
+![Original GPT-6.1 Terra scores for both teams on the same six scenarios. The table below gives the scores in text.](terra-scores.svg)
+
+<details>
+<summary>Terra scores in text, with task IDs and round counts</summary>
 
 | Scenario | Task or opening | Rounds | Astra TS | Astra CS | Sol TS | Sol CS |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -22,30 +44,41 @@ The two teams completed the same first task in each of six scenarios. **Sol scor
 
 </details>
 
-## Why the Research scores diverged
+## What changed with the judge?
 
-On Research task 1, both teams earned 4 out of 5 for innovation and safety. Sol earned 4 for feasibility and Astra earned 3. Averaging those three ratings and multiplying by 20 gives Sol **80.00** and Astra **73.33**.
+Neon assigned a higher score in 13 of the 24 comparisons, a lower score in two and the same score in nine. The agent responses, tool outputs and game outcomes were fixed. The differences reflect how the judges rated the same evidence.
 
-The [released coordination scorer](../../scripts/run_benchmark.py#L342-L379) averages the available planning and communication ratings. A missing rating is excluded. The distinction matters here.
+| Measure | Terra | Neon |
+| --- | --- | --- |
+| Research coordination | Astra led 90 to 60 | Sol led 100 to 90 |
+| Werewolf coordination | Sol led 82 to 74 | Astra led 98 to 94 |
+| Bargaining task | Astra led 70.00 to 66.67 | Both scored 73.33 |
+| Coding task | Both scored 40 | Both scored 50 |
 
-| Team | Conversations recorded | Planning | Communication | CS calculation |
-| --- | ---: | ---: | ---: | ---: |
-| GPT-6.3 Astra | 5 | 4/5 | 5/5 | (4 + 5) ÷ 2 × 20 = 90 |
-| GPT-6.2 Sol | 0 | 3/5 | No rating | 3 × 20 = 60 |
+### Why Sol received 100 for Research coordination
 
-Sol’s coordination score reflects planning alone. The 30-point gap compares scores built from different sets of ratings.
+The [released scorer](../../scripts/run_benchmark.py#L342-L379) excludes missing communication ratings. Sol recorded no conversations on Research task 1, so its score depends entirely on the planning rating. **A coordination score of 100 in this case tells us only that Neon rated Sol’s plan 5 out of 5.** Terra rated that plan 3 out of 5.
 
-## What the pilot measured
+| Team | Recorded conversations | Neon planning | Neon communication | Neon CS | Terra planning | Terra communication | Terra CS |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| GPT-6.3 Astra | 5 | 4/5 | 5/5 | 90 | 4/5 | 5/5 | 90 |
+| GPT-6.2 Sol | 0 | 5/5 | No rating | 100 | 3/5 | No rating | 60 |
 
-The pilot used [MARBLE revision 056add0](https://github.com/bjpranav/MARBLE/tree/056add0819aa65820efe421f6a4a616d10521f05). Each team’s model controlled its agents and planner in the [graph engine](../../marble/engine/engine.py). GPT-6.1 Terra evaluated both teams. Werewolf used a separate game loop.
+The [Research scoring audit](../RESEARCH_NOTE.md) explains why missing communication ratings matter when comparing teams.
 
-| Scenario | Task score and pilot conditions |
+## How the comparison was run
+
+The pilot used [MARBLE revision 056add0](https://github.com/bjpranav/MARBLE/tree/056add0819aa65820efe421f6a4a616d10521f05). Each team’s model controlled its agents and planner in the five [graph scenarios](../../marble/engine/engine.py). Werewolf used a separate game loop.
+
+Neon evaluated 55 saved judge requests, including planning, communication, milestones and task-specific evaluation. Each accepted request used the original messages and tool definitions. Two initial Coding evaluations contained an extra instruction. They were discarded and repeated with the original prompts. No agent actions were regenerated. Each judge supplied one set of ratings per case.
+
+| Scenario | Evidence and scoring |
 | --- | --- |
-| Research | The first round used the supplied brief and agent messaging. External paper lookup was disabled. |
-| Minecraft | Both teams matched one third of the blueprint in separate Java 1.19.2 worlds. Terra graded planning and communication, which the standard Minecraft runner skips. |
-| Database | Both teams correctly diagnosed the injected fault in a fresh PostgreSQL environment. An existing extension triggered a warning during slow-query collection. |
-| Coding | The task score averages four code-review grades. Both initial drafts reached the output limit. Terra graded the resulting submissions. |
-| Bargaining | The first-round task score averages six buyer and seller ratings. The two teams received identical planning and communication ratings. |
-| Werewolf | The teams played villagers against Terra on the same newly generated nine-player opening. Both met three of five objectives in one night and day. Seven weighted ratings determined coordination. |
+| Research | The first round used the supplied brief and agent messaging. External paper lookup was disabled. Task score averages innovation, safety and feasibility. |
+| Minecraft | Each team matched one third of the blueprint in two rounds. The block match sets TS. Both judges evaluated coordination, which the standard Minecraft runner skips. |
+| Database | After two rounds, each judge extracted the predicted labels from the saved diagnoses. Both teams identified the injected fault. An existing extension triggered a warning during slow-query collection. |
+| Coding | Both initial drafts reached the output limit. Each judge graded the code available after two rounds on four criteria. Both gave each submission 1/5 for executability. |
+| Bargaining | Each judge rated the buyer and seller separately after the first round. TS averages the six ratings. |
+| Werewolf | Both villager teams faced Terra as the wolves for one night and day from the same generated opening. Both met three of five objectives. Only the seven weighted coordination ratings were reassessed. |
 
-The comparison uses the same round count for both teams within each scenario. Research and Bargaining use the first round and its own final evaluation. Minecraft, Database and Coding use two rounds. The [score data](scores.csv) includes the task or opening ID, the number of rounds and both scores for each team.
+The [component ratings](ratings.csv) use −1 for an absent communication rating. For graph coordination, take the mean of the valid ratings for each component, average the available component means, and multiply by 20. Milestone counts do not affect TS or CS. For Werewolf, the [game evaluator](../../marble/evaluator/werewolf_evaluator.py#L332-L358) applies its own weights.

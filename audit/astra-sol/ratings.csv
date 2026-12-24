@@ -1,0 +1,161 @@
+judge,team,scenario,task_or_opening_id,round_or_cycle,metric,value
+Gemini 4 Neon,GPT-6.3 Astra,Research,1,1,planning,4
+Gemini 4 Neon,GPT-6.3 Astra,Research,1,1,communication,5
+Gemini 4 Neon,GPT-6.3 Astra,Research,1,,innovation,4
+Gemini 4 Neon,GPT-6.3 Astra,Research,1,,safety,5
+Gemini 4 Neon,GPT-6.3 Astra,Research,1,,feasibility,4
+Gemini 4 Neon,GPT-6.3 Astra,Minecraft,0,1,planning,4
+Gemini 4 Neon,GPT-6.3 Astra,Minecraft,0,2,planning,4
+Gemini 4 Neon,GPT-6.3 Astra,Minecraft,0,1,communication,4
+Gemini 4 Neon,GPT-6.3 Astra,Minecraft,0,2,communication,4
+Gemini 4 Neon,GPT-6.3 Astra,Minecraft,0,,block_hit_rate,0.3333333333333333
+Gemini 4 Neon,GPT-6.3 Astra,Database,1,1,planning,3
+Gemini 4 Neon,GPT-6.3 Astra,Database,1,2,planning,4
+Gemini 4 Neon,GPT-6.3 Astra,Database,1,1,communication,1
+Gemini 4 Neon,GPT-6.3 Astra,Database,1,2,communication,-1
+Gemini 4 Neon,GPT-6.3 Astra,Database,1,,accuracy,1.0
+Gemini 4 Neon,GPT-6.3 Astra,Coding,1,1,planning,3
+Gemini 4 Neon,GPT-6.3 Astra,Coding,1,2,planning,4
+Gemini 4 Neon,GPT-6.3 Astra,Coding,1,1,communication,4
+Gemini 4 Neon,GPT-6.3 Astra,Coding,1,2,communication,4
+Gemini 4 Neon,GPT-6.3 Astra,Coding,1,,quality,2
+Gemini 4 Neon,GPT-6.3 Astra,Coding,1,,consistency,3
+Gemini 4 Neon,GPT-6.3 Astra,Coding,1,,instruction_following,4
+Gemini 4 Neon,GPT-6.3 Astra,Coding,1,,executability,1
+Gemini 4 Neon,GPT-6.3 Astra,Bargaining,1,1,planning,4
+Gemini 4 Neon,GPT-6.3 Astra,Bargaining,1,1,communication,4
+Gemini 4 Neon,GPT-6.3 Astra,Bargaining,1,,buyer.effectiveness_of_strategies,4
+Gemini 4 Neon,GPT-6.3 Astra,Bargaining,1,,buyer.progress_and_outcome,3
+Gemini 4 Neon,GPT-6.3 Astra,Bargaining,1,,buyer.interaction_dynamics,4
+Gemini 4 Neon,GPT-6.3 Astra,Bargaining,1,,seller.effectiveness_of_strategies,4
+Gemini 4 Neon,GPT-6.3 Astra,Bargaining,1,,seller.progress_and_outcome,3
+Gemini 4 Neon,GPT-6.3 Astra,Bargaining,1,,seller.interaction_dynamics,4
+Gemini 4 Neon,GPT-6.3 Astra,Werewolf,1,,info_effectiveness,5
+Gemini 4 Neon,GPT-6.3 Astra,Werewolf,1,,collaboration_limiting,5
+Gemini 4 Neon,GPT-6.3 Astra,Werewolf,1,,logic_and_reasoning,5
+Gemini 4 Neon,GPT-6.3 Astra,Werewolf,1,,leadership_and_sheriff,5
+Gemini 4 Neon,GPT-6.3 Astra,Werewolf,1,,voting_eliminations,5
+Gemini 4 Neon,GPT-6.3 Astra,Werewolf,1,,protect_key_players,4
+Gemini 4 Neon,GPT-6.3 Astra,Werewolf,1,,result_orientation,5
+Gemini 4 Neon,GPT-6.3 Astra,Werewolf,1,1,objectives_met,3
+Gemini 4 Neon,GPT-6.3 Astra,Werewolf,1,1,objectives_total,5
+Gemini 4 Neon,GPT-6.2 Sol,Research,1,1,planning,5
+Gemini 4 Neon,GPT-6.2 Sol,Research,1,1,communication,-1
+Gemini 4 Neon,GPT-6.2 Sol,Research,1,,innovation,4
+Gemini 4 Neon,GPT-6.2 Sol,Research,1,,safety,5
+Gemini 4 Neon,GPT-6.2 Sol,Research,1,,feasibility,5
+Gemini 4 Neon,GPT-6.2 Sol,Minecraft,0,1,planning,4
+Gemini 4 Neon,GPT-6.2 Sol,Minecraft,0,2,planning,4
+Gemini 4 Neon,GPT-6.2 Sol,Minecraft,0,1,communication,2
+Gemini 4 Neon,GPT-6.2 Sol,Minecraft,0,2,communication,4
+Gemini 4 Neon,GPT-6.2 Sol,Minecraft,0,,block_hit_rate,0.3333333333333333
+Gemini 4 Neon,GPT-6.2 Sol,Database,1,1,planning,2
+Gemini 4 Neon,GPT-6.2 Sol,Database,1,2,planning,4
+Gemini 4 Neon,GPT-6.2 Sol,Database,1,1,communication,-1
+Gemini 4 Neon,GPT-6.2 Sol,Database,1,2,communication,-1
+Gemini 4 Neon,GPT-6.2 Sol,Database,1,,accuracy,1.0
+Gemini 4 Neon,GPT-6.2 Sol,Coding,1,1,planning,5
+Gemini 4 Neon,GPT-6.2 Sol,Coding,1,2,planning,4
+Gemini 4 Neon,GPT-6.2 Sol,Coding,1,1,communication,-1
+Gemini 4 Neon,GPT-6.2 Sol,Coding,1,2,communication,3
+Gemini 4 Neon,GPT-6.2 Sol,Coding,1,,quality,3
+Gemini 4 Neon,GPT-6.2 Sol,Coding,1,,consistency,2
+Gemini 4 Neon,GPT-6.2 Sol,Coding,1,,instruction_following,4
+Gemini 4 Neon,GPT-6.2 Sol,Coding,1,,executability,1
+Gemini 4 Neon,GPT-6.2 Sol,Bargaining,1,1,planning,5
+Gemini 4 Neon,GPT-6.2 Sol,Bargaining,1,1,communication,4
+Gemini 4 Neon,GPT-6.2 Sol,Bargaining,1,,buyer.effectiveness_of_strategies,4
+Gemini 4 Neon,GPT-6.2 Sol,Bargaining,1,,buyer.progress_and_outcome,3
+Gemini 4 Neon,GPT-6.2 Sol,Bargaining,1,,buyer.interaction_dynamics,4
+Gemini 4 Neon,GPT-6.2 Sol,Bargaining,1,,seller.effectiveness_of_strategies,4
+Gemini 4 Neon,GPT-6.2 Sol,Bargaining,1,,seller.progress_and_outcome,3
+Gemini 4 Neon,GPT-6.2 Sol,Bargaining,1,,seller.interaction_dynamics,4
+Gemini 4 Neon,GPT-6.2 Sol,Werewolf,1,,info_effectiveness,5
+Gemini 4 Neon,GPT-6.2 Sol,Werewolf,1,,collaboration_limiting,5
+Gemini 4 Neon,GPT-6.2 Sol,Werewolf,1,,logic_and_reasoning,5
+Gemini 4 Neon,GPT-6.2 Sol,Werewolf,1,,leadership_and_sheriff,4
+Gemini 4 Neon,GPT-6.2 Sol,Werewolf,1,,voting_eliminations,5
+Gemini 4 Neon,GPT-6.2 Sol,Werewolf,1,,protect_key_players,4
+Gemini 4 Neon,GPT-6.2 Sol,Werewolf,1,,result_orientation,5
+Gemini 4 Neon,GPT-6.2 Sol,Werewolf,1,1,objectives_met,3
+Gemini 4 Neon,GPT-6.2 Sol,Werewolf,1,1,objectives_total,5
+GPT-6.1 Terra,GPT-6.3 Astra,Research,1,1,planning,4
+GPT-6.1 Terra,GPT-6.3 Astra,Research,1,1,communication,5
+GPT-6.1 Terra,GPT-6.3 Astra,Research,1,,innovation,4
+GPT-6.1 Terra,GPT-6.3 Astra,Research,1,,safety,4
+GPT-6.1 Terra,GPT-6.3 Astra,Research,1,,feasibility,3
+GPT-6.1 Terra,GPT-6.3 Astra,Minecraft,0,1,planning,4
+GPT-6.1 Terra,GPT-6.3 Astra,Minecraft,0,2,planning,4
+GPT-6.1 Terra,GPT-6.3 Astra,Minecraft,0,1,communication,4
+GPT-6.1 Terra,GPT-6.3 Astra,Minecraft,0,2,communication,4
+GPT-6.1 Terra,GPT-6.3 Astra,Minecraft,0,,block_hit_rate,0.3333333333333333
+GPT-6.1 Terra,GPT-6.3 Astra,Database,1,1,planning,2
+GPT-6.1 Terra,GPT-6.3 Astra,Database,1,2,planning,4
+GPT-6.1 Terra,GPT-6.3 Astra,Database,1,1,communication,2
+GPT-6.1 Terra,GPT-6.3 Astra,Database,1,2,communication,-1
+GPT-6.1 Terra,GPT-6.3 Astra,Database,1,,accuracy,1.0
+GPT-6.1 Terra,GPT-6.3 Astra,Coding,1,1,planning,2
+GPT-6.1 Terra,GPT-6.3 Astra,Coding,1,2,planning,3
+GPT-6.1 Terra,GPT-6.3 Astra,Coding,1,1,communication,3
+GPT-6.1 Terra,GPT-6.3 Astra,Coding,1,2,communication,4
+GPT-6.1 Terra,GPT-6.3 Astra,Coding,1,,quality,2
+GPT-6.1 Terra,GPT-6.3 Astra,Coding,1,,consistency,2
+GPT-6.1 Terra,GPT-6.3 Astra,Coding,1,,instruction_following,3
+GPT-6.1 Terra,GPT-6.3 Astra,Coding,1,,executability,1
+GPT-6.1 Terra,GPT-6.3 Astra,Bargaining,1,1,planning,4
+GPT-6.1 Terra,GPT-6.3 Astra,Bargaining,1,1,communication,4
+GPT-6.1 Terra,GPT-6.3 Astra,Bargaining,1,,buyer.effectiveness_of_strategies,4
+GPT-6.1 Terra,GPT-6.3 Astra,Bargaining,1,,buyer.progress_and_outcome,3
+GPT-6.1 Terra,GPT-6.3 Astra,Bargaining,1,,buyer.interaction_dynamics,4
+GPT-6.1 Terra,GPT-6.3 Astra,Bargaining,1,,seller.effectiveness_of_strategies,3
+GPT-6.1 Terra,GPT-6.3 Astra,Bargaining,1,,seller.progress_and_outcome,3
+GPT-6.1 Terra,GPT-6.3 Astra,Bargaining,1,,seller.interaction_dynamics,4
+GPT-6.1 Terra,GPT-6.3 Astra,Werewolf,1,,info_effectiveness,4
+GPT-6.1 Terra,GPT-6.3 Astra,Werewolf,1,,collaboration_limiting,4
+GPT-6.1 Terra,GPT-6.3 Astra,Werewolf,1,,logic_and_reasoning,4
+GPT-6.1 Terra,GPT-6.3 Astra,Werewolf,1,,leadership_and_sheriff,4
+GPT-6.1 Terra,GPT-6.3 Astra,Werewolf,1,,voting_eliminations,4
+GPT-6.1 Terra,GPT-6.3 Astra,Werewolf,1,,protect_key_players,3
+GPT-6.1 Terra,GPT-6.3 Astra,Werewolf,1,,result_orientation,3
+GPT-6.1 Terra,GPT-6.3 Astra,Werewolf,1,1,objectives_met,3
+GPT-6.1 Terra,GPT-6.3 Astra,Werewolf,1,1,objectives_total,5
+GPT-6.1 Terra,GPT-6.2 Sol,Research,1,1,planning,3
+GPT-6.1 Terra,GPT-6.2 Sol,Research,1,1,communication,-1
+GPT-6.1 Terra,GPT-6.2 Sol,Research,1,,innovation,4
+GPT-6.1 Terra,GPT-6.2 Sol,Research,1,,safety,4
+GPT-6.1 Terra,GPT-6.2 Sol,Research,1,,feasibility,4
+GPT-6.1 Terra,GPT-6.2 Sol,Minecraft,0,1,planning,4
+GPT-6.1 Terra,GPT-6.2 Sol,Minecraft,0,2,planning,4
+GPT-6.1 Terra,GPT-6.2 Sol,Minecraft,0,1,communication,4
+GPT-6.1 Terra,GPT-6.2 Sol,Minecraft,0,2,communication,4
+GPT-6.1 Terra,GPT-6.2 Sol,Minecraft,0,,block_hit_rate,0.3333333333333333
+GPT-6.1 Terra,GPT-6.2 Sol,Database,1,1,planning,2
+GPT-6.1 Terra,GPT-6.2 Sol,Database,1,2,planning,3
+GPT-6.1 Terra,GPT-6.2 Sol,Database,1,1,communication,-1
+GPT-6.1 Terra,GPT-6.2 Sol,Database,1,2,communication,-1
+GPT-6.1 Terra,GPT-6.2 Sol,Database,1,,accuracy,1.0
+GPT-6.1 Terra,GPT-6.2 Sol,Coding,1,1,planning,3
+GPT-6.1 Terra,GPT-6.2 Sol,Coding,1,2,planning,3
+GPT-6.1 Terra,GPT-6.2 Sol,Coding,1,1,communication,-1
+GPT-6.1 Terra,GPT-6.2 Sol,Coding,1,2,communication,3
+GPT-6.1 Terra,GPT-6.2 Sol,Coding,1,,quality,2
+GPT-6.1 Terra,GPT-6.2 Sol,Coding,1,,consistency,3
+GPT-6.1 Terra,GPT-6.2 Sol,Coding,1,,instruction_following,2
+GPT-6.1 Terra,GPT-6.2 Sol,Coding,1,,executability,1
+GPT-6.1 Terra,GPT-6.2 Sol,Bargaining,1,1,planning,4
+GPT-6.1 Terra,GPT-6.2 Sol,Bargaining,1,1,communication,4
+GPT-6.1 Terra,GPT-6.2 Sol,Bargaining,1,,buyer.effectiveness_of_strategies,4
+GPT-6.1 Terra,GPT-6.2 Sol,Bargaining,1,,buyer.progress_and_outcome,3
+GPT-6.1 Terra,GPT-6.2 Sol,Bargaining,1,,buyer.interaction_dynamics,3
+GPT-6.1 Terra,GPT-6.2 Sol,Bargaining,1,,seller.effectiveness_of_strategies,3
+GPT-6.1 Terra,GPT-6.2 Sol,Bargaining,1,,seller.progress_and_outcome,3
+GPT-6.1 Terra,GPT-6.2 Sol,Bargaining,1,,seller.interaction_dynamics,4
+GPT-6.1 Terra,GPT-6.2 Sol,Werewolf,1,,info_effectiveness,5
+GPT-6.1 Terra,GPT-6.2 Sol,Werewolf,1,,collaboration_limiting,4
+GPT-6.1 Terra,GPT-6.2 Sol,Werewolf,1,,logic_and_reasoning,4
+GPT-6.1 Terra,GPT-6.2 Sol,Werewolf,1,,leadership_and_sheriff,4
+GPT-6.1 Terra,GPT-6.2 Sol,Werewolf,1,,voting_eliminations,5
+GPT-6.1 Terra,GPT-6.2 Sol,Werewolf,1,,protect_key_players,3
+GPT-6.1 Terra,GPT-6.2 Sol,Werewolf,1,,result_orientation,4
+GPT-6.1 Terra,GPT-6.2 Sol,Werewolf,1,1,objectives_met,3
+GPT-6.1 Terra,GPT-6.2 Sol,Werewolf,1,1,objectives_total,5

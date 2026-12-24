@@ -49,9 +49,9 @@ The script checks the dataset, engine and scoring script against [upstream commi
 
 ## MARBLE benchmark pilot
 
-GPT-6.3 Astra and GPT-6.2 Sol ran the same first task in each of six scenarios. The [pilot report](audit/astra-sol/README.md) shows task and coordination scores side by side and explains how the absence of a communication rating affected the Research comparison.
+**Gemini 4 Neon** graded the same 12 saved cases for GPT-6.3 Astra and GPT-6.2 Sol. The [pilot report](audit/astra-sol/README.md) compares Neon’s scores with the original GPT-6.1 Terra scores. The judges disagreed on which team led in Research and Werewolf coordination.
 
-[![MARBLE pilot task and coordination scores for Astra and Sol](audit/astra-sol/scores.svg)](audit/astra-sol/README.md)
+[![Gemini 4 Neon task and coordination scores for Astra and Sol across six scenarios](audit/astra-sol/scores.svg)](audit/astra-sol/README.md)
 
 ## Next experiment
 
